@@ -7,7 +7,7 @@
 * [migrations](https://github.com/Ujinjinjin/dingo/wiki/migrations)
 * [provider](https://github.com/Ujinjinjin/dingo/wiki/provider)
 
-## More
+## Getting started
 
 * [basics](https://github.com/Ujinjinjin/dingo/wiki/basics)
 * [installation](https://github.com/Ujinjinjin/dingo/wiki/installation)

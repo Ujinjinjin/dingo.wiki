@@ -2,6 +2,8 @@
 
 ## Ubuntu 20.04
 
+### install
+
 To install `dingo` on Ubuntu-20.04 run following commands:
 
 ```shell
@@ -17,6 +19,8 @@ Then add `/usr/share/dingo` to the `$PATH` environment variable. Run following c
 ```shell
 dingo --version
 ```
+
+### uninstall
 
 To uninstall `dingo` use:
 
