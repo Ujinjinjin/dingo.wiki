@@ -1,2 +1,6 @@
-Controllers:
-* [Migrations](https://github.com/Ujinjinjin/dingo/wiki/migrations)
+# Controllers
+
+* [config](https://github.com/Ujinjinjin/dingo/wiki/config)
+* [logs](https://github.com/Ujinjinjin/dingo/wiki/logs)
+* [migrations](https://github.com/Ujinjinjin/dingo/wiki/migrations)
+* [provider](https://github.com/Ujinjinjin/dingo/wiki/provider)
