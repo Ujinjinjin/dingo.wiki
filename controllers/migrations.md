@@ -25,7 +25,7 @@ Options:
 | name | synonym | description |
 |-----:|:-------:|:------------|
 | --name | -n | name of the migration file |
-| --config-path | -c | custom path to configuration file |
+| --path | -p | path where migration file will be created |
 
 Usage:
 
